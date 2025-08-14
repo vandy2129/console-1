@@ -1,0 +1,10 @@
+console.log("x");
+console.log("b");
+console.log("z");
+console.log("e");
+console.log("f");
+console.log("d");
+console.log("k");
+console.log("v");
+console.log("t");
+console.log("i");

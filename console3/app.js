@@ -1,0 +1,10 @@
+console.log(10, "hi", true);
+console.log(30, "hello", true);
+console.log(40, "hey", true);
+console.log(50, "what", true);
+console.log(60, "50", true);
+console.log(70, "why", true);
+console.log(80, "who", true);
+console.log(50, "hello", true);
+console.log(40, "hi", true);
+console.log(60, "hey", true);

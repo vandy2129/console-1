@@ -1,0 +1,10 @@
+console.error("alert");
+console.error("respond");
+console.error("feedback");
+console.error("respawn");
+console.error("what!!");
+console.error("never");
+console.error("apply");
+console.error("data");
+console.error("cool");
+console.error("man");

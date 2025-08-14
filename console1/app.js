@@ -1,0 +1,10 @@
+console.log(100);
+console.log(200);
+console.log(300);
+console.log(400);
+console.log(500);
+console.log(600);
+console.log(700);
+console.log(800);
+console.log(900);
+console.log(1000);

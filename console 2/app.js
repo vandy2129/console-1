@@ -1,0 +1,10 @@
+console.log("hello world");
+console.log("hi world");
+console.log("how may i help you");
+console.log("we are active");
+console.log("we are at your service");
+console.log("what is going on");
+console.log("how may i help you");
+console.log("we are online");
+console.log("welcome");
+console.log("we are online 24/7");

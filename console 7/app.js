@@ -1,0 +1,10 @@
+console.table({name:"vandy", email: "info@www.com"});
+console.table({name:"money", email: "vandy@www.com"});
+console.table({name:"the bank", email: "www.com"});
+console.table({name:"what", email: "yahoo.com"});
+console.table({name:"mouse", email: "@gmail.com"});
+console.table({name:"coding", email: "@coding.com"});
+console.table({name:"copilot", email: "@conpilot.com"});
+console.table({name:"monitor", email: "@monitor.com"});
+console.table({name:firefox, email: "firefox@gmail.com"});
+console.table({name:"charger", email: "charger.@www.com"});
